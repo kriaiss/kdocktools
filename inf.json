@@ -1,0 +1,24 @@
+{
+  "name": "kdocktools",
+  "author": "kriaiss",
+  "version": "1.0.0",
+  "ktools_version": "2.0.0",
+  "description": "multi-monitor dock lock and display switcher for macos",
+  "readme": "multi-monitor dock controller for locking the macos dock to a chosen display or moving it cleanly (may work unstably due to macos limitations).\n\n**highlights:**\n- **display lock**: prevents accidental cursor touches along the bottom edge of other monitors from moving the dock\n- **dock switcher**: pick a monitor from the **dock tools** menu and touch its bottom edge to move and lock the dock there\n- **dock controls & hotkey**: toggle **auto-hide dock**, trigger **restart dock**, and bind a global **toggle dock lock** shortcut\n\n**requires:** macos accessibility & input monitoring permissions · **dependencies:** none",
+  "preview": "kdocktools_dark.png",
+  "screenshots": [
+    "kdocktools_dark.png",
+    "kdocktools_light.png"
+  ],
+  "dependencies": [],
+  "hotkeys": {
+    "toggle_lock": {
+      "label": "toggle dock lock",
+      "hotkey": "",
+      "callback": "toggle_lock"
+    }
+  },
+  "preserve": [
+    "config.json"
+  ]
+}
